@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">متصفح سفار</string>
+    <string name="app_tagline">تصفّح الإنترنت بسهولة</string>
+    <string name="new_tab_title">علامة تبويب جديدة</string>
+    <string name="start_page_label">صفحة البداية</string>
+
+    <!-- Address bar & navigation -->
+    <string name="address_hint">بحث أو إدخال URL</string>
+    <string name="quick_access_title">الوصول السريع</string>
+    <string name="quick_access_edit">تعديل</string>
+    <string name="quick_access_done">تم</string>
+    <string name="quick_access_add_title">إضافة إلى الوصول السريع</string>
+    <string name="quick_access_name_hint">اسم الموقع</string>
+    <string name="quick_access_url_hint">عنوان URL</string>
+    <string name="quick_access_add_button">إضافة</string>
+    <string name="cd_add_shortcut">إضافة اختصار</string>
+    <string name="cd_remove_shortcut">إزالة الاختصار</string>
+    <string name="cd_site_info">معلومات الموقع</string>
+    <string name="cd_clear_text">مسح النص</string>
+    <string name="cd_stop">إيقاف</string>
+    <string name="cd_refresh">تحديث</string>
+    <string name="cd_page_actions">إجراءات الصفحة</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_forward">تقدم</string>
+    <string name="cd_home">الرئيسية</string>
+    <string name="cd_tabs">علامات التبويب</string>
+    <string name="cd_menu">القائمة</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="cd_options">خيارات</string>
+    <string name="cd_delete">حذف</string>
+    <string name="cd_navigate_up">العودة</string>
+
+    <!-- Home shortcuts -->
+    <string name="shortcut_google">Google</string>
+    <string name="shortcut_youtube">YouTube</string>
+    <string name="shortcut_news">الأخبار</string>
+    <string name="shortcut_shopping">التسوق</string>
+
+    <!-- Sections & Pages -->
+    <string name="bookmarks_title">المفضلة</string>
+    <string name="history_title">سجل التصفح</string>
+    <string name="history_short">السجل</string>
+    <string name="saved_pages_title">الصفحات المحفوظة</string>
+    <string name="saved_pages_short">صفحات محفوظة</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="main_menu_title">القائمة الرئيسية</string>
+    <string name="tabs_count_title">علامات التبويب (%1$d)</string>
+    <string name="tabs_screen_title">علامات تبويب</string>
+    <string name="tabs_enable_private_mode">تشغيل\nالوضع السري</string>
+    <string name="tabs_new_tab_action">علامة تبويب جديدة</string>
+    <string name="tabs_search_hint">بحث في علامات التبويب</string>
+    <string name="tabs_private_badge">سري</string>
+    <string name="cd_search_tabs">بحث في علامات التبويب</string>
+
+    <!-- Tabs & Menu actions -->
+    <string name="action_new_tab">تبويب جديد</string>
+    <string name="action_private_tab">تبويب خاص</string>
+    <string name="action_private_mode">وضع خاص</string>
+    <string name="action_close_all_tabs">إغلاق جميع التبويبات</string>
+    <string name="action_open_private_tab">فتح تبويب خاص</string>
+    <string name="action_find_in_page">بحث بالصفحة</string>
+    <string name="action_find_inside_page">بحث داخل الصفحة</string>
+    <string name="action_desktop_mode">سطح المكتب</string>
+    <string name="action_desktop_site">موقع سطح المكتب</string>
+    <string name="action_add_bookmark">إضافة إلى المفضلة</string>
+    <string name="action_save_page_link">حفظ الصفحة بدون إنترنت</string>
+    <string name="action_copy_link">نسخ الرابط</string>
+    <string name="action_share_link">مشاركة الرابط</string>
+    <string name="action_day_mode">الوضع النهاري</string>
+    <string name="action_night_mode">الوضع الليلي</string>
+    <string name="private_browsing_title">خصوصية التصفح الخاص</string>
+    <string name="private_browsing_subtitle">التبويب الخاص لا يضيف الصفحات إلى سجل التطبيق.</string>
+
+    <!-- Menu Grid (15 items) -->
+    <string name="menu_downloads">ملفات محملة</string>
+    <string name="menu_previous_pages">الصفحات السابقة</string>
+    <string name="menu_saved_pages">الصفحات المحفوظة</string>
+    <string name="menu_add_page_to">إضافة صفحة إلى</string>
+    <string name="menu_share">مشاركة</string>
+    <string name="menu_dark_mode">الوضع الداكن</string>
+    <string name="menu_ad_blockers">أدوات حظر الإعلانات</string>
+    <string name="menu_find_on_page">العثور على الصفحة</string>
+    <string name="menu_desktop_site">موقع سطح المكتب</string>
+    <string name="menu_text_size">حجم النص</string>
+    <string name="menu_zoom">تكبير</string>
+    <string name="menu_addons">التطبيقات الإضافية</string>
+    <string name="menu_close_browser">إغلاق تطبيق الإنترنت</string>
+    <string name="menu_print_pdf">طباعة/PDF</string>
+    <string name="menu_settings">الإعدادات</string>
+
+    <!-- Menu Dialogs & Feedback -->
+    <string name="add_to_quick_access">الوصول السريع</string>
+    <string name="msg_quick_access_added">تمت الإضافة إلى الوصول السريع.</string>
+    <string name="ad_blocker_title">أدوات حظر الإعلانات</string>
+    <string name="ad_blocker_toggle">تفعيل حظر الإعلانات والمتعقبات</string>
+    <string name="ad_blocker_desc">يحظر طلبات النطاقات الإعلانية المعروفة أثناء التصفح.</string>
+    <string name="text_size_title">حجم النص (%1$d%%)</string>
+    <string name="zoom_title">تكبير الصفحة</string>
+    <string name="zoom_in">تكبير +</string>
+    <string name="zoom_out">تصغير -</string>
+    <string name="zoom_reset">إعادة ضبط</string>
+    <string name="addons_title">التطبيقات الإضافية والأدوات</string>
+    <string name="msg_download_started">بدأ تنزيل الملف.</string>
+    <string name="msg_downloads_unavailable">تعذّر فتح مدير التنزيلات.</string>
+    <string name="msg_print_unavailable">تعذّر فتح خدمة الطباعة.</string>
+
+    <!-- Find in page -->
+    <string name="find_hint">بحث داخل الصفحة</string>
+    <string name="cd_find_prev">السابق</string>
+    <string name="cd_find_next">التالي</string>
+
+    <!-- Site info dialog -->
+    <string name="site_secure_title">اتصال مشفّر</string>
+    <string name="site_insecure_title">اتصال غير مشفّر</string>
+    <string name="site_home_message">أنت في صفحة البداية.</string>
+    <string name="site_secure_message">يستخدم هذا الموقع HTTPS لتشفير الاتصال بين جهازك والموقع. هذا لا يعني بالضرورة أن محتوى الموقع موثوق.</string>
+    <string name="site_insecure_message">هذا الموقع لا يستخدم HTTPS. تجنب إدخال معلومات حساسة.</string>
+    <string name="close_button">إغلاق</string>
+
+    <!-- Messages & Snackbars -->
+    <string name="msg_load_error">تعذّر تحميل الصفحة. تحقق من اتصال الإنترنت.</string>
+    <string name="msg_open_link_error">لم نتمكن من فتح الرابط.</string>
+    <string name="msg_bookmark_open_first">افتح صفحة أولاً لإضافتها إلى المفضلة.</string>
+    <string name="msg_bookmark_exists">هذه الصفحة موجودة في المفضلة.</string>
+    <string name="msg_bookmark_added">تمت الإضافة إلى المفضلة.</string>
+    <string name="msg_save_no_page">لا توجد صفحة لحفظها.</string>
+    <string name="msg_save_exists">الصفحة محفوظة مسبقاً.</string>
+    <string name="msg_save_in_progress">جاري حفظ الصفحة بدون إنترنت…</string>
+    <string name="msg_save_added">تم حفظ الصفحة بنجاح. يمكنك فتحها الآن بدون إنترنت.</string>
+    <string name="msg_save_failed">تعذّر حفظ الصفحة للعمل بدون إنترنت.</string>
+    <string name="saved_offline_badge">محفوظة بدون إنترنت</string>
+    <string name="msg_link_copied">تم نسخ الرابط.</string>
+    <string name="msg_history_cleared">تم مسح سجل التصفح.</string>
+
+    <!-- Items page -->
+    <string name="search_hint">بحث</string>
+    <string name="empty_items">لا توجد عناصر لعرضها.</string>
+    <string name="cd_clear_history">مسح السجل</string>
+    <string name="dialog_clear_history_title">مسح سجل التصفح؟</string>
+    <string name="dialog_clear_history_body">سيتم حذف جميع عناصر السجل المحفوظة.</string>
+    <string name="dialog_clear_all_title">مسح السجل؟</string>
+    <string name="dialog_clear_all_body">هل تريد حذف سجل التصفح بالكامل؟</string>
+    <string name="cancel_button">إلغاء</string>
+    <string name="delete_button">حذف</string>
+
+    <!-- Settings -->
+    <string name="settings_search_engine">محرك البحث</string>
+    <string name="settings_address_position">موضع شريط العنوان</string>
+    <string name="settings_address_bottom">أسفل الشاشة</string>
+    <string name="settings_address_top">أعلى الشاشة</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_theme_system">حسب إعدادات الجهاز</string>
+    <string name="settings_theme_light">نهاري</string>
+    <string name="settings_theme_dark">ليلي</string>
+    <string name="settings_privacy">الخصوصية</string>
+    <string name="settings_clear_history">مسح سجل التصفح</string>
+    <string name="settings_clear_history_subtitle">يحذف سجل التصفح المحفوظ داخل التطبيق.</string>
+    <string name="settings_site_permissions">أذونات المواقع</string>
+    <string name="settings_site_permissions_subtitle">يطلب Android الأذونات عند الحاجة. إدارة أذونات المواقع المتقدمة غير مفعّلة في هذا الإصدار.</string>
+    <string name="settings_privacy_disclaimer">وضع التصفح الخاص لا يحفظ عناوين الصفحات في سجل التطبيق، لكنه لا يوفر عزلاً كاملاً لملفات تعريف الارتباط أو بيانات المواقع.</string>
+
+    <!-- Backup & Restore -->
+    <string name="settings_backup_section">النسخ الاحتياطي والاستعادة</string>
+    <string name="settings_backup_create">إنشاء نسخة احتياطية</string>
+    <string name="settings_backup_create_subtitle">حفظ المفضلة والسجل والصفحات المحفوظة والاختصارات والإعدادات في ملف.</string>
+    <string name="settings_backup_restore">استعادة نسخة احتياطية</string>
+    <string name="settings_backup_restore_subtitle">استيراد البيانات المحفوظة من ملف نسخة احتياطية سابق.</string>
+    <string name="dialog_restore_title">استعادة النسخة الاحتياطية؟</string>
+    <string name="dialog_restore_body">سيتم استبدال البيانات الحالية بمحتوى الملف (%1$d مفضلة، %2$d سجل، %3$d صفحة محفوظة، %4$d اختصار).</string>
+    <string name="restore_button">استعادة</string>
+    <string name="msg_backup_saved">تم حفظ النسخة الاحتياطية بنجاح.</string>
+    <string name="msg_backup_save_failed">تعذّر حفظ النسخة الاحتياطية.</string>
+    <string name="msg_backup_restored">تمت استعادة البيانات بنجاح.</string>
+    <string name="msg_backup_invalid">ملف النسخة الاحتياطية غير صالح أو تالف.</string>
+
+    <!-- SSL Certificate Warning -->
+    <string name="ssl_warning_title">تحذير أمان الشهادة</string>
+    <string name="ssl_warning_body">تعذّر التحقق من شهادة الأمان للموقع:\n%1$s\n\nالسبب: %2$s\n\nقد تكون بياناتك معرضة للخطر إذا تابعت.</string>
+    <string name="ssl_reason_untrusted">الجهة المُصدِرة للشهادة غير موثوقة.</string>
+    <string name="ssl_reason_expired">انتهت صلاحية شهادة الموقع.</string>
+    <string name="ssl_reason_id_mismatch">اسم النطاق لا يطابق الشهادة.</string>
+    <string name="ssl_reason_not_yet_valid">شهادة الموقع غير صالحة بعد (تحقق من تاريخ الجهاز).</string>
+    <string name="ssl_reason_date_invalid">تاريخ الشهادة غير صالح.</string>
+    <string name="ssl_reason_invalid">شهادة الأمان غير صالحة.</string>
+    <string name="ssl_back_to_safety">العودة للأمان</string>
+    <string name="ssl_proceed_anyway">المتابعة على أي حال</string>
+
+    <!-- Link Context Menu -->
+    <string name="link_open_new_tab">فتح في علامة تبويب جديدة</string>
+    <string name="link_open_private_tab">فتح في علامة تبويب خاصة</string>
+    <string name="shortcut_reorder_action">إعادة ترتيب الاختصارات</string>
+    <string name="shortcut_delete_action">حذف الاختصار</string>
+    <string name="shortcut_edit_hint">اسحب أي اختصار لإعادة ترتيبه أو اضغط على ✕ لحذفه</string>
+    <string name="cd_move_right">تحريك لليمين</string>
+    <string name="cd_move_left">تحريك لليسار</string>
+
+    <!-- Personal Data & Saved Passwords -->
+    <string name="personal_data_title">البيانات الشخصية وكلمات المرور</string>
+    <string name="personal_data_subtitle">إدارة أسماء المستخدمين وكلمات المرور المحفوظة والمعلومات الشخصية (%1$d)</string>
+    <string name="settings_personal_data_section">البيانات الشخصية</string>
+    <string name="passwords_tab_title">كلمات المرور (%1$d)</string>
+    <string name="profile_tab_title">المعلومات الشخصية</string>
+    <string name="save_passwords_toggle">طلب حفظ كلمات المرور</string>
+    <string name="save_passwords_toggle_desc">يظهر رسالة عند كتابة اسم المستخدم وكلمة المرور في أي موقع لتأكيد الحفظ بنعم أو لا.</string>
+    <string name="prompt_save_password_title">هل تريد حفظ اسم المستخدم وكلمة المرور؟</string>
+    <string name="prompt_update_password_title">هل تريد تحديث اسم المستخدم وكلمة المرور؟</string>
+    <string name="prompt_save_button">نعم</string>
+    <string name="prompt_dont_save_button">لا</string>
+    <string name="credential_username_label">اسم المستخدم</string>
+    <string name="credential_password_label">كلمة المرور</string>
+    <string name="credential_site_name_label">اسم الموقع</string>
+    <string name="credential_site_url_label">رابط تسجيل الدخول</string>
+    <string name="credential_login_button">فتح الموقع</string>
+    <string name="credential_add_title">إضافة بيانات تسجيل دخول</string>
+    <string name="credential_empty_title">لا توجد كلمات مرور محفوظة</string>
+    <string name="credential_empty_desc">عند تسجيل الدخول في أي موقع، سيظهر لك سؤال لحفظ اسم المستخدم وكلمة المرور هنا.</string>
+    <string name="dialog_clear_passwords_title">حذف جميع كلمات المرور؟</string>
+    <string name="dialog_clear_passwords_body">سيتم حذف جميع أسماء المستخدمين وكلمات المرور المحفوظة نهائياً.</string>
+    <string name="msg_credential_saved">تم حفظ اسم المستخدم وكلمة المرور.</string>
+    <string name="msg_credential_updated">تم تحديث اسم المستخدم وكلمة المرور.</string>
+    <string name="msg_credential_deleted">تم حذف بيانات الحساب.</string>
+    <string name="msg_credentials_cleared">تم حذف جميع كلمات المرور المحفوظة.</string>
+    <string name="msg_username_copied">تم نسخ اسم المستخدم.</string>
+    <string name="msg_password_copied">تم نسخ كلمة المرور.</string>
+    <string name="cd_show_password">إظهار كلمة المرور</string>
+    <string name="cd_hide_password">إخفاء كلمة المرور</string>
+    <string name="cd_copy_username">نسخ اسم المستخدم</string>
+    <string name="cd_copy_password">نسخ كلمة المرور</string>
+    <string name="cd_add_credential">إضافة بيانات دخول</string>
+    <string name="cd_clear_passwords">حذف جميع كلمات المرور</string>
+    <string name="profile_full_name">الاسم الكامل</string>
+    <string name="profile_email">البريد الإلكتروني</string>
+    <string name="profile_phone">رقم الهاتف</string>
+    <string name="profile_address">العنوان</string>
+    <string name="profile_save_button">حفظ المعلومات الشخصية</string>
+    <string name="profile_clear_button">مسح المعلومات</string>
+    <string name="msg_profile_saved">تم حفظ المعلومات الشخصية.</string>
+    <string name="msg_profile_cleared">تم مسح المعلومات الشخصية.</string>
+    <string name="action_save_site_credentials">حفظ بيانات الدخول للموقع</string>
+</resources>

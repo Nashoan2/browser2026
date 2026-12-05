@@ -1,11 +1,21 @@
-<div align="center">
+# متصفح سفار - Android (Kotlin + Jetpack Compose)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+متصفح أندرويد عربي مبني بلغة Kotlin وJetpack Compose مع Android WebView.
 
-  <h1>Built with AI Studio</h2>
+## الميزات الموجودة
+- تصفح المواقع وفتح روابط HTTP/HTTPS والبحث بمحرك البحث المختار (Google، DuckDuckGo، Bing، Yahoo).
+- تبويبات متعددة مع التبديل والإغلاق وإنشاء تبويب خاص أو إغلاق جميع التبويبات.
+- حفظ المفضلة، الصفحات المحفوظة، وسجل التصفح محلياً عبر `SharedPreferences`.
+- بحث داخل الصفحة، تحديث وإيقاف التحميل، رجوع وتقدم، ومعلومات أمان الاتصال.
+- مشاركة الرابط، نسخ الرابط، وضع سطح المكتب.
+- اختيار موضع شريط العنوان (أعلى أو أسفل الشاشة) ومحرك البحث والمظهر (حسب النظام، نهاري، ليلي).
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## البنية التقنية
+- **اللغة والإطار**: Kotlin + Jetpack Compose (Material 3) مع دعم كامل للغة العربية واتجاه RTL.
+- **التنقل**: Navigation Compose مع مسارات آمنة النوع عبر `kotlinx.serialization`.
+- **محرك العرض**: `android.webkit.WebView` مع إدارة مستقلة لكل تبويب.
+- **التخزين المحلي**: `SharedPreferences` بصيغة JSON.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## ملاحظات مهمة
+- التصفح الخاص يمنع حفظ عناوينه في سجل التطبيق، لكنه لا يضمن عزلاً كاملاً لملفات تعريف الارتباط أو بيانات المواقع عن التبويبات العادية.
+- إدارة التنزيلات المتقدمة، إضافات المتصفح، وأذونات المواقع المتقدمة غير مفعّلة في هذا الإصدار.
